@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E0F7FA" android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/imgLightLarge"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginBottom="15dp"
+        android:src="@drawable/ic_light" />
+
+    <TextView
+        android:id="@+id/tv_success_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="مبروك! تم تسجيل الدخول بنجاح"
+        android:textSize="50sp"
+        android:textColor="#004D40"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+</LinearLayout>

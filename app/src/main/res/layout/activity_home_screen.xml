@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#7DBED0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/imgTopBanner"
+            android:layout_width="185dp"
+            android:layout_height="185dp"
+            android:src="@drawable/science_tree"
+            android:layout_marginBottom="5dp"
+            android:scaleType="centerInside" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="العلم"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgLightLarge"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_marginBottom="15dp"
+            android:src="@drawable/ic_light" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="والجهل "
+            android:textColor="#FFFFFF"
+            android:textSize="30dp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/imgLockLarge"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/ic_lock" />
+
+    </LinearLayout>
+</LinearLayout>
